@@ -48,8 +48,8 @@ This is licensed under `(C)Copyright 1997-2004, Rich ¥Weeds¥ Nagel - All right
 However, it may be redistributed as freeware.
 
 
-The classic Freepats is used shipped my many linux distros. <br/>
-I just copied it from voidlinux install. <br/>
+The classic Freepats is provided for many linux distros. <br/>
+I just copied it from my voidlinux install. <br/>
 This is licensed under GPLv2-or-later <br/>
 It can be found here: <br/>
 https://freepats.zenvoid.org/SoundSets/general-midi.html
