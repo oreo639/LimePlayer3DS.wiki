@@ -33,7 +33,7 @@ Unimplemented.
 
 ### WildMidiCFG
 Set location of wildmidi.cfg (or timidity.cfg). <br/>
-WildMidi only supports GravisUltraSound patchsets, so sf2 files won't work. You can find some working ones here (with some minor edits to work properly on the 3ds) <br/>
+WildMidi only supports GravisUltraSound patchsets, so sf2 files won't work. You can find some working ones here (with some minor edits) <br/>
 https://drive.google.com/drive/u/0/folders/13TPysjnGx7GEOt6QM0hKcbCeVMln2ijd
 
 Dgguspat is a modified version of, what I believe to be dgguspat used by easyrpg. You can find the original one here: <br/>
