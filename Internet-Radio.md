@@ -4,7 +4,7 @@ Internet Radio, or NetRadio for short is a term for online audio streams, usuall
 LimePlayer currently only supports mp3 streams, however opus and possibly vorbis support is planed.
 
 ## Connecting to a NetRadio station
-You can connect to a net radio station using a playlist file.
+You can connect to a netradio station using a playlist file.
 
 There are various formats, however the two most common formats, m3u and pls are supported by LimePlayer.
 
