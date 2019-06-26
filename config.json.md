@@ -57,21 +57,24 @@ https://freepats.zenvoid.org/SoundSets/general-midi.html
 ### lang
 Set which language you want to use. <br/>
 
-Here is a list of all selectible language. (from 0 onward)
+Here is a list of all selectible languages.
+
+You can use either their code (ie: "jp") <br/>
+or their number (ie: 1)
 ```
-LANG_SYSTEM = 0,  ///< System Language
-LANG_JP,          ///< Japanese
-LANG_EN,          ///< English
-LANG_FR,          ///< French
-LANG_DE,          ///< German
-LANG_IT,          ///< Italian
-LANG_ES,          ///< Spanish
-LANG_ZH,          ///< Simplified Chinese
-LANG_KO,          ///< Korean
-LANG_NL,          ///< Dutch
-LANG_PT,          ///< Portugese
-LANG_RU,          ///< Russian
-LANG_TW          ///< Traditional Chinese
+sy = 0,  ///< System Language
+jp = 1,  ///< Japanese
+en = 2,  ///< English
+fr = 3,  ///< French
+de = 4,  ///< German
+it = 5,  ///< Italian
+es = 6,  ///< Spanish
+zh = 7,  ///< Simplified Chinese
+ko = 8,  ///< Korean
+nl = 9,  ///< Dutch
+pt = 10, ///< Portugese
+ru = 11, ///< Russian
+tw = 12  ///< Traditional Chinese
 ```
 Just put the number that corresponds with the language you want to select.
 
