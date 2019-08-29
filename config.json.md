@@ -4,21 +4,26 @@ LimePlayer3DS uses a config.json in order to load settings related to the applic
 Here is the example:
 ``` json
 {
-	"settings": {
-		"theme": 0,
-		"WildMidiCFG": "/3ds/limeplayer3ds/8mbgmpat/timidity.cfg",
-		"lang": 0
-	},
-	"playlists": [
-		{
-			"name": "Playlist1",
-			"file": "/music/Examplefile.mid"
-		},
-		{
-			"name": "Playlist2",
-			"file": "/music/Examplefile.mp3"
-		}
-	]
+        "Note": "You can find documentation on LimePlayer3DS's config.json at https://github.com/Oreo639/LimePlayer3DS/wiki/config.json",
+        "settings": {
+                "theme": 0,
+                "WildMidiCFG": "/3ds/limeplayer3ds/8mbgmpat/timidity.cfg",
+                "language": "sy"
+        },
+        "playlists": [
+                {
+                        "name": "Sinoh Tunes",
+                        "file": [
+                                "/Galacticrunt.mid",
+                                "/Lake.mid",
+                                "/Elite_Four.mp3"
+                        ]
+                },
+                {
+                        "name": "Vapour Mus",
+                        "file": "/vapour.wav"
+                }
+        ]
 }
 ```
 
@@ -54,12 +59,12 @@ This is licensed under GPLv2-or-later <br/>
 It can be found here: <br/>
 https://freepats.zenvoid.org/SoundSets/general-midi.html
 
-### lang
+### language
 Set which language you want to use. <br/>
 
 Here is a list of all selectible languages.
 
-You can use either their code (ie: "jp") <br/>
+You can use either their code in lowercase (ie: "jp") <br/>
 or their number (ie: 1)
 ```
 sy = 0,  ///< System Language
@@ -79,4 +84,19 @@ tw = 12  ///< Traditional Chinese
 Just put the number that corresponds with the language you want to select.
 
 # playlists
-Playlist support is unimplemented and is subject to change.
+Playlist support is unimplemented.
+
+In the playlist is an array of objects. Inside each object, you should can set the title of the playlist in the `name` section and then have either a string or an array of strings in the `file` section. 
+
+The following represents an array of strings for the `file` section
+```
+"file": [
+        "/Galacticrunt.mid",
+        "/Lake.mid",
+        "/Elite_Four.mp3"
+]
+``` 
+The following represents a string for the `file` section
+```
+"file": "/vapour.wav"
+```
