@@ -41,7 +41,7 @@ Set location of wildmidi.cfg (or timidity.cfg). <br/>
 WildMidi only supports GravisUltraSound patchsets, so sf2 files won't work. You can find some working ones here (with some minor edits) <br/>
 https://drive.google.com/drive/u/0/folders/13TPysjnGx7GEOt6QM0hKcbCeVMln2ijd
 
-dgguspat-mod is a highly modified of dgguspat, by an author I can't rember. You can find the original one here: <br/>
+dgguspat-mod is a highly modified of dgguspat. I first found it being distributed with easyrpg. I rember finding the copy linked in the drive elsewhere, but I can't rember where. You can find the original one here: <br/>
 https://doomworld.com/idgames/music/dgguspat <br/>
 This is released under the Public Domain.
 
