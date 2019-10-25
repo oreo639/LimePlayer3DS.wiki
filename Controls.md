@@ -10,6 +10,8 @@ Some of these hotkeys are not obvious, thus this will just serve as a quick chee
 ```
 <A>       | Select/Play/Change directory
 <B>       | Go back
-{L}<B>    | Exit Playback
-{L}[UP]   | Pause/Play
+<X><Y>    | Exit Playback
+<X><A>    | Skip to next song
+<X>[UP]   | Pause/Play
+{L}/{R}   | Switch windows (browser and player controls)
 ```
