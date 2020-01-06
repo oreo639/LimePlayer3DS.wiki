@@ -8,6 +8,8 @@ Some of these hotkeys are not obvious, thus this will just serve as a quick chee
 + []: Directional Button + Circle Pad
 
 ```
+<SELECT>  | Enter quick menu
+<START>   | Exit application
 <A>       | Select/Play/Change directory
 <B>       | Go back
 <X><Y>    | Exit Playback
