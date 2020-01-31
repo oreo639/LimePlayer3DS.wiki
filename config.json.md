@@ -7,7 +7,7 @@ Here is the example:
         "Note": "You can find documentation on LimePlayer3DS's config.json at https://github.com/Oreo639/LimePlayer3DS/wiki/config.json",
         "settings": {
                 "theme": 0,
-                "WildMidiCFG": "/3ds/limeplayer3ds/8mbgmpat/timidity.cfg",
+                "WildMidiCFG": "/3ds/limeplayer3ds/freepats/wildmidi.cfg",
                 "language": "sy"
         },
         "playlists": [
