@@ -38,29 +38,32 @@ Unimplemented.
 
 ### WildMidiCFG
 Set location of wildmidi.cfg (or timidity.cfg). <br/>
-WildMidi only supports GravisUltraSound patchsets, so sf2 files won't work. You can find some working ones here (with some minor edits) <br/>
+WildMidi only supports GravisUltraSound patchsets, so sf2 files won't work. You can find some tested patchsets here (with some minor edits) <br/>
 https://drive.google.com/drive/u/0/folders/13TPysjnGx7GEOt6QM0hKcbCeVMln2ijd
 
-dgguspat-mod is a highly modified of dgguspat. I first found it being distributed with easyrpg. I rember finding the copy linked in the drive elsewhere, but I can't rember where. You can find the original one here: <br/>
+The patches included are:
+
++ Freepats, which is provided by many linux distros. <br/>
+I just copied it from my voidlinux install. <br/>
+It can be found here: <br/>
+https://freepats.zenvoid.org/SoundSets/general-midi.html <br/>
+Copyright: <br/>
+This is licensed under GPLv2-or-later
+
+
++ dgguspat-mod is a highly modified of dgguspat. I first found it being distributed with easyrpg. I rember finding the copy linked in the drive elsewhere, but I can't rember where. You can find the original one here: <br/>
 https://doomworld.com/idgames/music/dgguspat <br/>
 Copyright: <br/>
 All content that can be released under the Public Domain (as in isn't copyrighted elsewhere) is released under Public Domain.
 
 
-8mbgmpat is a modified version of 8mbgmpat with all files being set to lowercase (useful for those on *nix systems) <br/>
++ 8mbgmpat is a modified version of 8mbgmpat with all files being set to lowercase (useful for those on *nix systems) <br/>
 The original one can be found here: <br/>
 https://www.doomworld.com/idgames/utils/sound_edit/8mbgmpat <br/>
 Copyright: <br/>
 This is licensed under `(C)Copyright 1997-2004, Rich ¥Weeds¥ Nagel - All rights reserved` <br/>
 However, it may be redistributed as freeware.
 
-
-The classic Freepats is provided for many linux distros. <br/>
-I just copied it from my voidlinux install. <br/>
-It can be found here: <br/>
-https://freepats.zenvoid.org/SoundSets/general-midi.html <br/>
-Copyright: <br/>
-This is licensed under GPLv2-or-later
 
 ### language
 Set which language you want to use. <br/>
