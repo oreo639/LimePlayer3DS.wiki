@@ -64,7 +64,7 @@ Copyright: <br/>
 This is licensed under `(C)Copyright 1997-2004, Rich ¥Weeds¥ Nagel - All rights reserved` <br/>
 However, it may be redistributed as freeware.
 
-Some that are not included are:
+Some that are not included, but are tested and compatible are:
 + https://doomworld.com/idgames/music/dgguspat <br/>
 Copyright: <br/>
 All content that can be released under the Public Domain (as in isn't copyrighted elsewhere) is released under Public Domain. <br/>
