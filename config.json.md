@@ -50,12 +50,12 @@ https://freepats.zenvoid.org/SoundSets/general-midi.html <br/>
 Copyright: <br/>
 This is licensed under GPLv2-or-later
 
-(Note: this was previously mislabeled as dgguspat)
 + eawpats: <br/>
 https://www.doomworld.com/idgames/sounds/eawpats <br/>
 Copyright: <br/>
 Free for non-commercial use, however all content that can be released under the Public Domain is released under Public Domain. <br/>
 By Eric A. Welsh
+(Note: eawpats was previously mislabeled as dgguspat-mod)
 
 + 8mbgmpat is a modified version of 8mbgmpat with all files being set to lowercase (useful for those on *nix systems) <br/>
 The original one can be found here: <br/>
