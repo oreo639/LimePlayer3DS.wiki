@@ -50,12 +50,12 @@ https://freepats.zenvoid.org/SoundSets/general-midi.html <br/>
 Copyright: <br/>
 This is licensed under GPLv2-or-later
 
-
-+ dgguspat-mod is a highly modified of dgguspat. I first found it being distributed with easyrpg. I rember finding the copy linked in the drive elsewhere, but I can't rember where. You can find the original one here: <br/>
-https://doomworld.com/idgames/music/dgguspat <br/>
+(Note: this was previously mislabeled as dgguspat)
++ eawpats: <br/>
+https://www.doomworld.com/idgames/sounds/eawpats <br/>
 Copyright: <br/>
-All content that can be released under the Public Domain (as in isn't copyrighted elsewhere) is released under Public Domain.
-
+Free for non-commercial use, however all content that can be released under the Public Domain is released under Public Domain. <br/>
+By Eric A. Welsh
 
 + 8mbgmpat is a modified version of 8mbgmpat with all files being set to lowercase (useful for those on *nix systems) <br/>
 The original one can be found here: <br/>
@@ -63,6 +63,12 @@ https://www.doomworld.com/idgames/utils/sound_edit/8mbgmpat <br/>
 Copyright: <br/>
 This is licensed under `(C)Copyright 1997-2004, Rich ¥Weeds¥ Nagel - All rights reserved` <br/>
 However, it may be redistributed as freeware.
+
+Some that are not included are:
++ https://doomworld.com/idgames/music/dgguspat <br/>
+Copyright: <br/>
+All content that can be released under the Public Domain (as in isn't copyrighted elsewhere) is released under Public Domain. <br/>
+By Simon Howard "fraggle"
 
 
 ### language
