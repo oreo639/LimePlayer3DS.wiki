@@ -54,7 +54,7 @@ This is licensed under GPLv2-or-later
 https://www.doomworld.com/idgames/sounds/eawpats <br/>
 Copyright: <br/>
 Free for non-commercial use, however all content that can be released under the Public Domain is released under Public Domain. <br/>
-By Eric A. Welsh
+By Eric A. Welsh <br/>
 (Note: eawpats was previously mislabeled as dgguspat-mod)
 
 + 8mbgmpat is a modified version of 8mbgmpat with all files being set to lowercase (useful for those on *nix systems) <br/>
