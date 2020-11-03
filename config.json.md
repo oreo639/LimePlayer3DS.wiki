@@ -14,7 +14,7 @@ Here is the example:
                 {
                         "name": "Sinoh Tunes",
                         "file": [
-                                "/Galacticrunt.mid",
+                                "/GalacticGrunt.mid",
                                 "/Lake.mid",
                                 "/Elite_Four.mp3"
                         ]
@@ -98,12 +98,12 @@ Just put the number that corresponds with the language you want to select.
 # playlists
 Playlist support is unimplemented.
 
-In the playlist is an array of objects. Inside each object, you should can set the title of the playlist in the `name` section and then have either a string or an array of strings in the `file` section. 
+In the playlist section is an array of objects. Inside each object, you should can set the title of the object in the `name` section and then have either a string or an array of strings in the `file` section. 
 
 The following represents an array of strings for the `file` section
 ```
 "file": [
-        "/Galacticrunt.mid",
+        "/GalacticGrunt.mid",
         "/Lake.mid",
         "/Elite_Four.mp3"
 ]
